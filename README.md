@@ -65,4 +65,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/0011-container-with-most-water) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
