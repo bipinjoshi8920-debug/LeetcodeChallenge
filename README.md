@@ -32,6 +32,7 @@
 | [0011-container-with-most-water](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/0011-container-with-most-water) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
 |  |
 | ------- |
@@ -91,4 +92,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bipinjoshi8920-debug/LeetcodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
